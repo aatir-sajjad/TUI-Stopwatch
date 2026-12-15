@@ -6,23 +6,23 @@ StopwatchWidget {
     padding: 1;
     height: 5;
 }
-#start{
+#start {
     dock: left;
 }
-#stop{
+#stop {
     dock: left;
     display: none;
 }
-#reset{
+#reset {
     dock: right;
 }
 TimeDisplay {
     height: 3;
     content-align: center middle;
 }
-.Started #start{
+.Started #start {
     display: none;
 }
-.Started #stop{
+.Started #stop {
     display: block;
 }
