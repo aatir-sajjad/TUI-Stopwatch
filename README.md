@@ -5,6 +5,18 @@ A clean, multi-row terminal stopwatch application built with Python and the Text
 # Screenshot:
 <img width="850" height="350" alt="Textual Stopwatch running in terminal" src="Screenshot/running.png" />
 
+# Installing:
+# Installing:
+Clone or download the repository and open a terminal in the project folder. Install Textual:
+```bash
+pip install textual
+```
+Then run the app:
+
+```bash
+python app.py
+```
+
 # Controls:
 Click different buttons to use them.
 Use "d" Toggle between dark and light mode
@@ -15,7 +27,7 @@ Runs on every terminal using mouse inputs and some keyboard inputs.
 
 # Dependencies:
 - Python 3.8+
-- Textual (`pip install textual`)
+- Textual
 
 # Help:
 If you have any queries or suggestions email me [Here](mailto:doer.aatir@gmail.com).
