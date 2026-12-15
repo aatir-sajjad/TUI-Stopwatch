@@ -1,0 +1,28 @@
+StopwatchWidget {
+    layout: horizontal;
+    background: $boost;
+    min-width: 65;
+    margin: 1;
+    padding: 1;
+    height: 5;
+}
+#start{
+    dock: left;
+}
+#stop{
+    dock: left;
+    display: none;
+}
+#reset{
+    dock: right;
+}
+TimeDisplay {
+    height: 3;
+    content-align: center middle;
+}
+.Started #start{
+    display: none;
+}
+.Started #stop{
+    display: block;
+}
